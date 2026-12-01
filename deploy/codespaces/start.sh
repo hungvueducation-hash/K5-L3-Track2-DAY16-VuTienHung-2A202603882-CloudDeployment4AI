@@ -13,8 +13,8 @@ docker run -d \
   --restart unless-stopped \
   -p 8080:8080 \
   -e APP_VERSION=v1 \
-  -e LLM_PROVIDER=gemini \
-  -e LLM_MODEL=gemini-3.1-flash-lite \
+  -e LLM_PROVIDER=openrouter \
+  -e LLM_MODEL=openrouter/free \
   -e LLM_API_KEY \
   "$image"
 

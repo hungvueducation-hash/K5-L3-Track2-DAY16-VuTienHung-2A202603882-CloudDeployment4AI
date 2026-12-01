@@ -3,7 +3,8 @@
 This path is an instructor-approval alternative when the class AWS/GCP
 sandbox is unavailable. It runs the exact public GHCR image digest inside a
 GitHub Codespace, exposes port 8080, and keeps the Gemini key in a repository
-Codespaces secret.
+Codespaces secret. The runtime uses OpenRouter's free model router so it does
+not depend on AWS, Google Cloud, or a paid model provider account.
 
 Evidence mapping:
 
