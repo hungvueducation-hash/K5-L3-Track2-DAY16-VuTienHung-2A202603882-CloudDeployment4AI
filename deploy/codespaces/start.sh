@@ -14,7 +14,7 @@ docker run -d \
   -p 8080:8080 \
   -e APP_VERSION=v1 \
   -e LLM_PROVIDER=openrouter \
-  -e LLM_MODEL=openrouter/free \
+  -e LLM_MODEL=nvidia/nemotron-3.5-lightning:free \
   -e LLM_API_KEY \
   "$image"
 
