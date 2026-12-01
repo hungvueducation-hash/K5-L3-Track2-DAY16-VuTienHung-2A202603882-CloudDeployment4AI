@@ -1,6 +1,6 @@
 {
   "name": "Day 16 Cloud Chatbot",
-  "image": "mcr.microsoft.com/devcontainers/universal:2",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
   "features": {
     "ghcr.io/devcontainers/features/docker-outside-of-docker:1": {}
   },
