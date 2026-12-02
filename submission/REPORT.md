@@ -1,8 +1,10 @@
 # Báo cáo Day 16 · Triển khai chatbot trên cloud
 
-> Lưu ý: AWS và Google Cloud cá nhân đều bị chặn ở bước kích hoạt billing.
-> Đây là lượt triển khai thay thế trên GitHub Codespaces; cần giảng viên chấp
-> thuận vì không phải ECS Fargate hoặc Cloud Run được liệt kê trong đề gốc.
+> Lưu ý: AWS và Google Cloud cá nhân đều bị chặn ở bước kích hoạt billing do
+> thẻ Visa dùng để xác minh thanh toán không hoạt động. Để không chậm tiến độ
+> hoàn thành bài, lượt chạy được chuyển sang GitHub Codespaces. Phương án này
+> cần giảng viên chấp thuận vì không phải ECS Fargate hoặc Cloud Run được liệt
+> kê trong đề gốc.
 
 ## Lượt chạy
 
@@ -79,6 +81,9 @@ cleanup_ok lab=day16-evidence provider=codespaces codespace=deleted secret=delet
 
 - Google Cloud project có billing account đóng nên Cloud Run không deploy được.
 - AWS account chưa kích hoạt subscription cho CloudFormation/ECS/EC2.
+- Không thể hoàn tất xác minh thanh toán trên cả hai nền tảng do thẻ Visa không
+  hoạt động. Vì vậy phương án GitHub Codespaces được chọn để bảo đảm tiến độ
+  hoàn thành và vẫn cung cấp đủ chuỗi bằng chứng deploy, verify, log, cleanup.
 - Hugging Face yêu cầu PRO cho Docker Spaces và credit trả trước cho Inference.
 - Gemini API free tier không khả dụng cho project của key hiện tại.
 - OpenRouter free router ban đầu chọn model quá nhỏ; model Nemotron cụ thể đã
