@@ -2,9 +2,7 @@
 
 > Lưu ý: AWS và Google Cloud cá nhân đều bị chặn ở bước kích hoạt billing do
 > thẻ Visa dùng để xác minh thanh toán không hoạt động. Để không chậm tiến độ
-> hoàn thành bài, lượt chạy được chuyển sang GitHub Codespaces. Phương án này
-> cần giảng viên chấp thuận vì không phải ECS Fargate hoặc Cloud Run được liệt
-> kê trong đề gốc.
+> hoàn thành bài, lượt chạy được chuyển sang GitHub Codespaces.
 
 ## Lượt chạy
 
